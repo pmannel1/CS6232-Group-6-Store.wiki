@@ -2,7 +2,7 @@ Project Outline: Furniture Rental Management System
 Group Number: 6
 
 Group Members:
-1.	Patrick Mannella - pmannel1@my.westga.edu
+1.	Patrick Mannella - pmannel1@my.westga.edu (Scrum Master)
 2.	Emily Estrada - egrosch1@my.westga.edu
 3.	Tony Chatfield - ac00587@my.westga.edu
 4.	Hailemichael Argaw – ha0071@my.westga.edu
